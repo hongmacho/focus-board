@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"cd /Users/hongpaul/develop/project-persnol/noname/projects/link-garden && node_modules/.bin/drizzle-kit generate 2>&1\",\"description\":\"Generate link-garden drizzle migrations\"}",
+  "error": "Exit code 1\nNo config path provided, using default 'drizzle.config.ts'\nReading config file '/Users/hongpaul/develop/project-persnol/noname/projects/link-garden/drizzle.config.ts'\nThis version of drizzle-kit requires newer version of drizzle-orm\nPlease update drizzle-orm package to the latest version 👍",
+  "timestamp": "2026-05-24T09:32:22.675Z",
+  "retry_count": 1
+}
